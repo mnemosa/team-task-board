@@ -4,7 +4,7 @@ function TaskList({tasks, onToggle}){
  return(
     <>
         {tasks.length === 0 ? (
-            <p>Завдань поки немає</p>
+            <p>No tasks yet</p>
         ) : (
             <ul>
                 {tasks.map((task) => (
