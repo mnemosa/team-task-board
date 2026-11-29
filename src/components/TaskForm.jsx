@@ -18,7 +18,7 @@ function TaskForm({onAdd}){
         setInputTask(event.target.value)}></input>
 
         {inputTask.length > 0 && inputTask.trim().length < 3 
-        && (<p>Мінімум 3 символи</p>)}
+        && (<p>Minimum 3 characters</p>)}
 
         <button disabled={inputTask.trim().length < 3}
         onClick={()=>handleAdd()}>Add task</button>
