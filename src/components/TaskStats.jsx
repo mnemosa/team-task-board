@@ -5,7 +5,7 @@ function TaskStats({tasks}){
     tasks.every((task) => task.completed)
     const doneCount = tasks.filter((task) => task.completed).length
 
-    return allDone ? <p>Все виконано 🎉</p>
-        : <p>Виконано {doneCount} з {tasks.length}</p>
+    return allDone ? <p>All tasks completed 🎉</p>
+    : <p>{doneCount} of {tasks.length} tasks completed</p>
 }
 export default TaskStats
