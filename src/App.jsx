@@ -14,7 +14,7 @@ function App(){
         <>
         <ThemeProvider>
             <FavoriteProvider>
-                <BrowserRouter>
+                <BrowserRouter basename={import.meta.env.BASE_URL}>
                     <Routes>
                         <Route element={<Layout />}>
                             <Route path="/" element={<Users />} />
